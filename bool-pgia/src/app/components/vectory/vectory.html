@@ -1,0 +1,11 @@
+<div class="results-container">
+  @for (r of results; track $index) {
+    <div class="result-card">
+      <div class="try-number">ניסיון {{ $index + 1 }}</div>
+      <div class="stats">
+        <span>בול: {{ r.bool }}</span>
+        <span>פגיעה: {{ r.pgia }}</span>
+      </div>
+    </div>
+  }
+</div>

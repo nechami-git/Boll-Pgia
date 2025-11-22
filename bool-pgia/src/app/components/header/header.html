@@ -1,0 +1,7 @@
+<h1>בול פגיעה</h1>
+<h3>✏️בחר את הצבע המתאים✏️</h3>
+
+<div class="circles">
+@for(c of listColor; track $index){
+  <button [disabled]="ClickColor(c)" [style.background-color]="c" class="circle" (click)="chooseColor(c)">  </button>
+}</div>

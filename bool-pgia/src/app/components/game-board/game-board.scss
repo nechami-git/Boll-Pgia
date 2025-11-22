@@ -1,0 +1,59 @@
+/* כותרת */
+h1 {
+  text-align: center;
+  font-size: 38px;
+  color: #8a2ebe;
+  margin: 25px 0;
+  font-family: 'Assistant', sans-serif;
+  text-shadow: 0 0 7px rgba(138, 46, 190, 0.25);
+}
+
+/* שורה של 4 הצבעים */
+.circles {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 10px 0;
+}
+
+/* עיגולים */
+.circle {
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  border: 4px solid black;
+  transition: 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* כדי שהצבעים ייראו טוב גם עם shadow */
+.circle:hover {
+  transform: scale(1.10);
+}
+
+/* רווחים בין שורות */
+br {
+  line-height: 40px;
+}
+
+/* הקומפוננטה של התוצאות נשארת כמו שהיא – רק ממורכזת */
+app-vectory {
+  display: block;
+  margin-top: 30px;
+}
+.circles {
+  position: relative;
+}
+
+.circles[data-result]::after {
+  content: attr(data-result);
+  position: absolute;
+  right: -120px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #f8f8f8;
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: 1px solid #bbb;
+  font-size: 14px;
+}

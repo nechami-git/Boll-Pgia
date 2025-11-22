@@ -1,0 +1,21 @@
+<app-header (chosed)="setColor($event)" [listColor]="colorList"></app-header>
+<app-vectory [results]="results"></app-vectory>
+<h1>לוח משחק🎮</h1>
+@for(c of bourdGame; track $index){
+<div class="circles">
+    @for(m of c; track $index){
+    <button [style.background-color]="m" class="circle"> </button>
+    }
+</div>
+<br>
+}
+
+
+
+
+
+
+
+
+
+
